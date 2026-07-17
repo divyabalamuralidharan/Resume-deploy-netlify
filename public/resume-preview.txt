@@ -1,0 +1,53 @@
+
+Divya B
+Full Stack Developer | React | JavaScript | TypeScript | Playwright
+divyajes226@gmail.com| +91-8072460998 | Chennai
+PROFESSIONAL SUMMARY
+Results-driven Software Engineer with 3+ years of experience in designing, developing, and testing scalable enterprise applications. Proficient in React.js, JavaScript, TypeScript, Node.js, .NET Core, SQL, and REST API development. Experienced in building responsive web applications, implementing API integrations, optimizing application performance, and working with database-driven solutions. Skilled in automation testing using Playwright, API testing with Postman, and delivering high-quality solutions in financial technology and enterprise applications. Strong understanding of full-stack development, software testing methodologies, and Agile development practices.
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, TypeScript, HTML5, CSS3
+Frontend Technologies: React.js, Carbon Design System, and Ant Design components, jQuery, Responsive Web Design, UI/UX Implementation
+Backend Technologies: .NET Core (Basic Knowledge), ASP.NET (Basic Knowledge), Node.js (Basic Knowledge), Express.js (Basic Knowledge), RESTful Web Services, API Development (Basic Knowledge)
+Databases: SQL Server, MongoDB, Database Design, Query Optimization, Stored Procedures, Data Modeling
+Cloud & DevOps: Microsoft Azure (Basic Knowledge), AWS (Basic Knowledge), CI/CD Concepts
+Tools & Practices: Git, GitHub, Jira, Visual Studio, VS Code, Post Man, API Testing
+Specialized Skills: Authentication (JWT, OAuth, Microservices Architecture)
+Automation Testing Skills: Playwright, TypeScript with Playwright, Page Object Model (POM), End-to-End (E2E) Testing, UI Automation Testing, Cross-Browser Testing, Test Automation Framework Development, Test Execution and Reporting, Locator Strategies, Auto-Waiting Mechanisms, Assertions, Screenshots and Trace Viewer
+API Testing Skills:  Postman, REST API Testing, HTTP Methods (GET, POST, PUT, DELETE), Request/Response Validation, Status Code Verification
+Testing Concepts: Functional Testing, Regression Testing, Smoke Testing, Integration Testing, Test Case Design, Defect Tracking, Agile Testing
+
+PROFESSIONAL EXPERIENCE
+Software Engineer | LoanDna Private Limited | Mar 2025 – Present
+RateLock Management System – Full-Stack Mortgage Rate Lock Platform
+Developed the Rate Lock application using React.js, building responsive and user-friendly interfaces while integrating backend REST APIs for seamless data communication.
+Contributed to frontend feature development using JavaScript, TypeScript, HTML5, CSS3, and Bootstrap, ensuring responsive design and cross-browser compatibility.
+Worked with backend technologies including .NET Core, ASP.NET, Node.js, and Express.js (Basic Knowledge) to support API integration and application functionality.
+Integrated RESTful APIs and implemented JWT-based authentication for secure user access and authorization.
+Participated in designing and testing application workflows, ensuring smooth functionality across the Rate Lock system.
+Performed UI, Functional, Regression, Smoke, and API Testing to validate application quality and business requirements.
+Developed and maintained end-to-end automation test scripts using Playwright with TypeScript following the Page Object Model (POM) design pattern.
+Automated critical business workflows including login, product search, file upload, navigation, and form validation, improving test coverage and execution efficiency.
+Executed API testing using Postman by validating request/response payloads, HTTP status codes, and REST API functionality.
+Collaborated with product owners, developers, QA engineers, and business analysts to analyze requirements, resolve defects, and deliver high-quality software in an Agile environment.
+Used Git, GitHub, Jira, Visual Studio, and Visual Studio Code for version control, issue tracking, and collaborative software development.
+Programmer | Analytic Brains Technologies | Aug 2023 – Feb 2025
+SpectraIQ – Data Visualization Application
+Tested the SpectraIQ data visualization application by executing detailed test cases to validate dashboard functionality, data accuracy, and user interactions.
+Performed UI testing, functional testing, sanity testing, and regression testing to ensure the reliability and performance of data visualization modules.
+Validated charts, graphs, reports, filters, and dashboard components to ensure accurate data representation and seamless user experience.
+Identified, documented, and tracked defects across visualization modules, collaborating with development teams to analyze issues and verify fixes.
+Conducted cross-browser testing to ensure consistent behavior and responsiveness across different environments
+Collaborated with developers and stakeholders to understand requirements, improve application quality, and support successful software releases.
+NOTABLE PROJECTS
+Rate Lock Management System | .NET Core Web API, React.js, TypeScript, SQL Server, JWT Authentication
+Real-time mortgage rate lock platform enabling customers to lock interest rates for property purchases.
+Impact: Improved application quality through automated UI testing using Playwright, API validation using Postman, and effective defect resolution.
+SpectraIQ Data Visualization Application  | React.js, TypeScript, Data Visualization, REST APIs, Playwright, API Testing
+Data visualization platform providing interactive dashboards, charts, graphs, and reports to analyze and present business data effectively.
+Impact: Improved application quality by validating data accuracy, testing visualization components, performing UI and regression testing, and automating critical workflows using Playwright.
+EDUCATION
+Bachelor of Computer Science(B.SC) | Sri Kanyaka Parameswari Arts and Science College for Women | 2022
+CERTIFICATIONS & CONTINUOUS LEARNING
+Java Full Stack Development (Capgemini Private Limited) |2023
+
